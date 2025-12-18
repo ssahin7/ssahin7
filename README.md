@@ -1,54 +1,56 @@
-Junior AI Engineer • Data Science • Computer Vision
+# 👋 Şevval Şahin
+Junior AI Engineer | Computer Vision | Machine Learning | Data Science
 
-Deep Learning, Machine Learning ve Computer Vision alanlarında projeler geliştiren Yapay Zeka Mühendisliği son sınıf öğrencisiyim.
-Medikal görüntüleme, güvenlik, zaman serisi analizi ve veri odaklı yapay zeka sistemleri üzerine çalışıyorum.
+---
 
-Generative AI • GAN • VAE • Reinforcement Learning • NLP • ML • CV • Image Processing
+## 🔗 İçindekiler
+- [🛠️ Programlama Dilleri](#-programlama-dilleri)
+- [🤖 Yapay Zeka / Makine Öğrenmesi](#-yapay-zeka--makine-öğrenmesi)
+- [🗄️ Veri Bilimi](#-veri-bilimi)
+- [⚙️ Araçlar & Platformlar](#-araçlar--platformlar)
+- [🎯 Projeler](#-projeler)
+- [🏆 Başarılar](#-başarılar)
 
-🌐 Diller
+---
 
-Türkçe (Ana dil)
-
-İngilizce (C1)
-
-🛠️ Teknolojiler & Araçlar
-💻 Programlama Dilleri
-
+## 🛠️ Programlama Dilleri
 Python • C • C++ • C# • SQL • MATLAB • HTML • CSS
 
-🤖 Yapay Zeka / Makine Öğrenmesi
+---
 
-PyTorch • TensorFlow • Scikit-learn • OpenCV
-CNN • Transformer • GAN • VAE • BiLSTM • Attention
-MediaPipe • Time Series Analysis • Reinforcement Learning
+## 🤖 Yapay Zeka / Makine Öğrenmesi
+PyTorch • TensorFlow • Scikit-learn • OpenCV  
+CNN • Transformer • GAN • VAE • BiLSTM • Attention  
+MediaPipe • Reinforcement Learning • Time Series
 
-🗄️ Veri Bilimi & Analiz
+---
 
+## 🗄️ Veri Bilimi
 Pandas • NumPy • Feature Engineering • Model Evaluation
 
-⚙️ Araçlar & Platformlar
+---
 
-Git • GitHub • Linux • Docker • Jupyter Notebook
+## ⚙️ Araçlar & Platformlar
+Git • GitHub • Linux • Docker • Jupyter Notebook  
 Android Studio • Unity • 3D Slicer
 
-🎯 Projelerden Öne Çıkanlar
+---
 
-Görüntü Tabanlı Deepfake Tespit Sistemi
+## 🎯 Projeler
+- Görüntü Tabanlı Deepfake Tespit Sistemi  
+- DTI-ALPS Medikal Görüntü Analizi  
+- GAN & VAE ile Görüntü Üretimi  
+- RL Tabanlı Rekonstrüksiyon Ajanı  
+- Telco Customer Churn Analizi  
+- FIYATIK – Araç Fiyat Tahmini
 
-DTI-ALPS Medikal Görüntü Analizi (FOI Finalisti)
+---
 
-GAN & VAE ile Görüntü Üretimi
+## 🏆 Başarılar
+- Siemens Healthineers – Future of Imaging (FOI) | Finalist  
+- ODTÜ & OSTİM Proje Pazarı | 3.lük
 
-RL Tabanlı Rekonstrüksiyon Ajanı
+---
 
-Telco Churn Analizi
-
-FIYATIK – Araç Fiyat Tahmini
-
-🏆 Başarılar & Yarışmalar
-
-Siemens Healthineers – Future of Imaging (FOI) | Finalist
-
-ODTÜ & OSTİM Proje Pazarı | 3.lük – Endüstriyel Simbiyoz Regresyon Modeli
-
+📫 **LinkedIn:** linkini buraya ekle  
 ⭐ GitHub profilimi ziyaret ettiğiniz için teşekkür ederim!
