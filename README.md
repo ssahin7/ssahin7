@@ -1,5 +1,5 @@
 # 👩‍💻 Şevval Şahin
-**Junior Yapay Zeka Mühendisi | Bilgisayarlı Görü | Makine Öğrenmesi | Veri Bilimi**
+**Yapay Zeka Mühendisi | Bilgisayarlı Görü | Makine Öğrenmesi | Veri Bilimi**
 
 ---
 
